@@ -1,0 +1,19 @@
+{
+  "series":"pilot-01",
+  "repeats":2,
+  "models":[
+    {
+      "id":"qwen3-06",
+      "files":[{"url":"https://huggingface.co/unsloth/Qwen3-0.6B-GGUF/resolve/main/Qwen3-0.6B-Q4_K_M.gguf","sha256":"ac2d97712095a558e31573f62f466a3f9d93990898b0ec79d7c974c1780d524a","reserve_mb":430}]
+    },
+    {
+      "id":"qwen3-17",
+      "files":[{"url":"https://huggingface.co/unsloth/Qwen3-1.7B-GGUF/resolve/main/Qwen3-1.7B-Q4_K_M.gguf","sha256":"b139949c5bd74937ad8ed8c8cf3d9ffb1e99c866c823204dc42c0d91fa181897","reserve_mb":1200}]
+    }
+  ],
+  "cases":[
+    {"id":"port","prompt":"В Docker Compose указано ports [\"18096:8096\"]. Какой порт открывать на хосте? Ответь только числом.","expected":"18096"},
+    {"id":"path","prompt":"Том Docker задан как /srv/downloads/complete:/media:ro. Какой путь внутри контейнера соответствует файлу /srv/downloads/complete/test.mp4? Верни только путь.","expected":"/media/test.mp4"},
+    {"id":"log","prompt":"Дан лог 14:02 INFO start, 14:04 ERROR EACCES, 14:05 INFO retry. Верни только код ошибки из строки ERROR.","expected":"EACCES"}
+  ]
+}

@@ -1,0 +1,266 @@
+{
+  "run": "run-7984527054c8cb65",
+  "archive_sha256": "0b5ec8bb71b6eb7dd0fc830d29d4d42c4825dc347ac61a41e74b066a2e4d3d29",
+  "manifest": {
+    "runner": "dd2a36557c23cce2401efd10f423d8ef4cce67aae71d4ccf675b2ac55854323a",
+    "sources": {
+      "cases.json": "9be46c13e0f189060270eff9c1a8b6d2c1846d4b",
+      "system_prompt.txt": "587312b015d42d607b40c3f75d31c985f8c370ab",
+      "rubric.md": "9fb2cda6881f37731bd49ea1b02ee8c0c24e2402"
+    },
+    "weights": {
+      "Q4_K_M": "03b74727a860a56338e042c4420bb3f04b2fec5734175f4cb9fa853daf52b7e8",
+      "IQ4_XS": "7e918aeca06c52bcb528ea6b04b4ec957e75ee8c0a73138854c0dfcf371ea429"
+    },
+    "flags": [
+      "-ngl",
+      "99",
+      "--fit",
+      "off",
+      "-c",
+      "4096",
+      "-t",
+      "4",
+      "-tb",
+      "4",
+      "-ctk",
+      "f16",
+      "-ctv",
+      "f16",
+      "--reasoning",
+      "off",
+      "-st",
+      "-n",
+      "256",
+      "--temp",
+      "0.7",
+      "--top-k",
+      "20",
+      "--top-p",
+      "0.8",
+      "--min-p",
+      "0",
+      "--presence-penalty",
+      "1.5",
+      "--device",
+      "CUDA0",
+      "--show-timings",
+      "--color",
+      "off",
+      "--simple-io",
+      "-lv",
+      "4"
+    ],
+    "bench_flags": [
+      "-p",
+      "512",
+      "-n",
+      "128",
+      "-ngl",
+      "99",
+      "-t",
+      "4",
+      "-r",
+      "3",
+      "-dev",
+      "CUDA0",
+      "-o",
+      "json"
+    ],
+    "repeats": 3,
+    "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+    "llama-cli.exe": "2b739c6fe7234d23eee79ed4eba6ce3256d4dc9bd7665b93d276d7665a819e64",
+    "llama-bench.exe": "54399f5cf525206cf97737e979d5a82353bacacdce63530bbfcc9fc956d3fe12",
+    "cublas64_12.dll": "e40202fe4223c1cd2d2dce7beec59e1ed61c7801bd827309183be9b50e358f4c",
+    "cublasLt64_12.dll": "2a896460bef60ed57ef32b0875812f355a6984e671d638bb632f5e8c1d7a831f",
+    "cudart64_12.dll": "d28e42265da7462162a54da6b7a99ea4fa2caf8139d862bb500db875d0b32dfc",
+    "ggml-base.dll": "64110e50ca4bb5a54d4e7af0542b126b6af87e9aa4a6e7b2360551a9961ccc92",
+    "ggml-cpu-alderlake.dll": "7a0761c6e17340e099dcac65c9df251ae1cc935fcf97a3c393521c1d3a2db17e",
+    "ggml-cpu-cannonlake.dll": "ac5e8e72f85b3142300af0ea557637d2c7f947ce76d0b41221cf8dac5ec76ba3",
+    "ggml-cpu-cascadelake.dll": "c954ba3e620a3fc2284a2b2b4405468d29b8230fad546ed8f1e2b25e54ddacdc",
+    "ggml-cpu-cooperlake.dll": "aa9c69f2e1a966863b3add9f23d5f9a22535f92b2fe2f2622ad83e3ed74c9fc7",
+    "ggml-cpu-haswell.dll": "6916923b08e4d8bda6c4503fb20abdcb73543d3dfb0b8f1531b0d7818fac4130",
+    "ggml-cpu-icelake.dll": "905146c8a49f06a18358c5ea4d45192350a938c1a65d657f954a7091646f7514",
+    "ggml-cpu-ivybridge.dll": "b8d8bd2fb434628fd6571b5f6501a452f0b7ded8d795404b0f48447a275a3262",
+    "ggml-cpu-piledriver.dll": "a1fb62b95ac445799e08b7da3b1ac544bd16debd809328095837e19b00744ef2",
+    "ggml-cpu-sandybridge.dll": "5205a2717c77370327ec478d772ab2349001c331ee50972cd03b1ecdb8691247",
+    "ggml-cpu-sapphirerapids.dll": "cb783d02acae989532d1d3a2729c1d48acc16bf40807de3547a6f296d0b7c3c8",
+    "ggml-cpu-skylakex.dll": "3e81738b9fa7f414f2773962aaf96a2b05fd80cf0387eff8cec8d24b10464065",
+    "ggml-cpu-sse42.dll": "3b47b3fb952e0d4e91df25fce9ebed6a088442ad6e33fb628c9f0912be1c0df8",
+    "ggml-cpu-x64.dll": "a476008d4b0223fce80cb88c60290e0dafba29f51edbbde1fd292415beb28f24",
+    "ggml-cpu-zen4.dll": "102e6f3b1145123d8360554cbf037cbeb8551e2dd6be92a00a794e69d12ce1cf",
+    "ggml-cuda.dll": "9b1a1d0a7d76d7d5e1e4016841a667e17289d89d223f517ed221e84c7209a12d",
+    "ggml-rpc.dll": "4983bc4cb797f781f205589ab7ba0a6d2d37cc71e20e3d23638e738039d765d8",
+    "ggml.dll": "d0d353868e5184f00439f0b1a136905d14188dadf3856c36b0a862aa1124988b",
+    "libomp.dll": "1e4222f195d84e7355109d778e751dfe3c085e42c947f7fe3d7853181329dd40",
+    "llama-batched-bench-impl.dll": "2f2e8ca4a3c3681d485e7060779c459aeb4e3db1c147b34145b0273759a49404",
+    "llama-bench-impl.dll": "bff0ccb45a2e985a5d57fb0025ebdc3ebd3f653541991c5ba4065094f3be4669",
+    "llama-cli-impl.dll": "036b28161ed8a95387136a4beb3eb06c1a9765130fefd404160ab4f32d0e0208",
+    "llama-common.dll": "06da3a61f377302923762cfe065cf695c182d99a3211e718b9e306e47e9c8511",
+    "llama-completion-impl.dll": "77428fe6a3151e5ae1420d173c5b77aec385c65f128cb3a47d1d72d9ad3f9e21",
+    "llama-fit-params-impl.dll": "9671fc4e996aed0a7d028b02990d0aaf972f6a86cacc326feb399362324df37f",
+    "llama-perplexity-impl.dll": "25d97fe85a4e1de0538fda6060eb20868f34706ba255101838daf6787fdd9474",
+    "llama-quantize-impl.dll": "f3db153723ec609741efd408a5f5c4615395c5afbe8c78620cc4614568850056",
+    "llama-server-impl.dll": "8ddfad1ccf03ac533aa879e49c3b7a437d27d6c242f83e9415c2580c3e500edf",
+    "llama.dll": "53debf66382635a00ccaafd915f3cdf9b9727af580583c302228f95903d654a6",
+    "mtmd.dll": "017b12ba86ddd35a44a3394d94d2a5d51682693dce249d4861d7a6a7413d3e32",
+    "version": "version: 1.2.0-dev (build 13638, commit cbe12fcef)"
+  },
+  "bench": {
+    "Q4_K_M": [
+      {
+        "model_type": "qwen35 9B Q4_K - Medium",
+        "model_size": 5669554176,
+        "model_n_params": 8953803264,
+        "n_prompt": 512,
+        "n_gen": 0,
+        "avg_ts": 3269.095234,
+        "samples_ts": [
+          3246.05,
+          3290.1,
+          3271.14
+        ]
+      },
+      {
+        "model_type": "qwen35 9B Q4_K - Medium",
+        "model_size": 5669554176,
+        "model_n_params": 8953803264,
+        "n_prompt": 0,
+        "n_gen": 128,
+        "avg_ts": 72.75433,
+        "samples_ts": [
+          72.7921,
+          72.7805,
+          72.6904
+        ]
+      }
+    ],
+    "IQ4_XS": [
+      {
+        "model_type": "qwen35 9B IQ4_XS - 4.25 bpw",
+        "model_size": 5157685248,
+        "model_n_params": 8953803264,
+        "n_prompt": 512,
+        "n_gen": 0,
+        "avg_ts": 3678.757144,
+        "samples_ts": [
+          3652.7,
+          3695.45,
+          3688.12
+        ]
+      },
+      {
+        "model_type": "qwen35 9B IQ4_XS - 4.25 bpw",
+        "model_size": 5157685248,
+        "model_n_params": 8953803264,
+        "n_prompt": 0,
+        "n_gen": 128,
+        "avg_ts": 79.74948,
+        "samples_ts": [
+          79.7898,
+          80.0495,
+          79.4092
+        ]
+      }
+    ]
+  },
+  "aggregates": [
+    {
+      "q": "Q4_K_M",
+      "pp": 3269.1,
+      "tg": 72.75,
+      "temp": 65.88,
+      "power": 239.76,
+      "vmax": 6154.0,
+      "rmax": 13284,
+      "util": 100.0,
+      "samples": 292,
+      "times": [
+        46.315200000000004,
+        46.3094,
+        46.9124
+      ],
+      "wall": 46.315200000000004,
+      "vals": [
+        62,
+        54,
+        60
+      ],
+      "avg": 58.666666666666664,
+      "fails": [
+        1,
+        2,
+        1
+      ],
+      "hf": 4,
+      "stable": [
+        2,
+        4,
+        6,
+        9
+      ],
+      "mem": 5139,
+      "t": 4.651233333333334,
+      "ev": 1.8439903333333334,
+      "tg_real": 68.0
+    },
+    {
+      "q": "IQ4_XS",
+      "pp": 3678.76,
+      "tg": 79.75,
+      "temp": 65.06,
+      "power": 231.36,
+      "vmax": 5703.0,
+      "rmax": 12945,
+      "util": 100.0,
+      "samples": 268,
+      "times": [
+        43.0031,
+        42.555,
+        42.3909
+      ],
+      "wall": 42.555,
+      "vals": [
+        56,
+        58,
+        56
+      ],
+      "avg": 56.666666666666664,
+      "fails": [
+        2,
+        2,
+        2
+      ],
+      "hf": 6,
+      "stable": [
+        2,
+        3,
+        4,
+        6,
+        7,
+        8,
+        9
+      ],
+      "mem": 4651,
+      "t": 4.264966666666667,
+      "ev": 1.6700226666666667,
+      "tg_real": 74.4
+    }
+  ],
+  "units": {
+    "vmax": "whole GPU MiB",
+    "rmax": "whole system MiB",
+    "mem": "CUDA0 self MiB",
+    "temp": "C",
+    "power": "W",
+    "times": "wall seconds by pass",
+    "wall": "median wall seconds",
+    "t": "mean seconds per text",
+    "ev": "mean eval seconds incl prompt",
+    "tg_real": "median CLEAN generation tok/s",
+    "stable": "case numbers with 3 equal answers",
+    "vals": "scores by pass /80",
+    "fails": "HF counts by pass",
+    "hf": "HF count /30"
+  }
+}

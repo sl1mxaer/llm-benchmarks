@@ -1,0 +1,176 @@
+{
+  "run": "pilot-01-c2040824fdaffdb0",
+  "archive_sha256": "5e11e6ad54712760efb943a6d5a3a759c480d701c910ef76f50d6d327c00035f",
+  "manifest": {
+    "engine": "672c7e5a8c0d4a5fcd0da34a3b3db34ab50c8010b78afe3cd29a5f02dc3e3209",
+    "flags": [
+      "--host",
+      "127.0.0.1",
+      "--cors-origins",
+      "localhost",
+      "-ngl",
+      "99",
+      "-c",
+      "4096",
+      "-np",
+      "1",
+      "--jinja",
+      "--reasoning",
+      "off"
+    ],
+    "plan": {
+      "cases": [
+        {
+          "expected": "18096",
+          "id": "port",
+          "prompt": "В Docker Compose указано ports [\"18096:8096\"]. Какой порт открывать на хосте? Ответь только числом."
+        },
+        {
+          "expected": "/media/test.mp4",
+          "id": "path",
+          "prompt": "Том Docker задан как /srv/downloads/complete:/media:ro. Какой путь внутри контейнера соответствует файлу /srv/downloads/complete/test.mp4? Верни только путь."
+        },
+        {
+          "expected": "EACCES",
+          "id": "log",
+          "prompt": "Дан лог 14:02 INFO start, 14:04 ERROR EACCES, 14:05 INFO retry. Верни только код ошибки из строки ERROR."
+        }
+      ],
+      "models": [
+        {
+          "files": [
+            {
+              "reserve_mb": 430,
+              "sha256": "ac2d97712095a558e31573f62f466a3f9d93990898b0ec79d7c974c1780d524a",
+              "url": "https://huggingface.co/unsloth/Qwen3-0.6B-GGUF/resolve/main/Qwen3-0.6B-Q4_K_M.gguf"
+            }
+          ],
+          "id": "qwen3-06"
+        },
+        {
+          "files": [
+            {
+              "reserve_mb": 1200,
+              "sha256": "b139949c5bd74937ad8ed8c8cf3d9ffb1e99c866c823204dc42c0d91fa181897",
+              "url": "https://huggingface.co/unsloth/Qwen3-1.7B-GGUF/resolve/main/Qwen3-1.7B-Q4_K_M.gguf"
+            }
+          ],
+          "id": "qwen3-17"
+        }
+      ],
+      "repeats": 2,
+      "series": "pilot-01"
+    },
+    "runner": "10d2e217ae9bc655630e04fff83b38a8ea78d7f8d5b7f307cbea7cf815f43b5d"
+  },
+  "answers": [
+    {
+      "model": "qwen3-06",
+      "case": "log",
+      "repeat": 1,
+      "ok": false,
+      "seconds": 0.078,
+      "content": "Код ошибки из строки `ERROR` в данном примере:  \n**`EACCES`**.",
+      "seed": 1001
+    },
+    {
+      "model": "qwen3-06",
+      "case": "path",
+      "repeat": 1,
+      "ok": false,
+      "seconds": 0.031,
+      "content": "/containers/test.mp4",
+      "seed": 1001
+    },
+    {
+      "model": "qwen3-06",
+      "case": "port",
+      "repeat": 1,
+      "ok": true,
+      "seconds": 0.062,
+      "content": "18096",
+      "seed": 1001
+    },
+    {
+      "model": "qwen3-06",
+      "case": "log",
+      "repeat": 2,
+      "ok": false,
+      "seconds": 0.062,
+      "content": "Код ошибки из строки `ERROR` в данном примере — это:\n\n`EACCES`",
+      "seed": 1002
+    },
+    {
+      "model": "qwen3-06",
+      "case": "path",
+      "repeat": 2,
+      "ok": false,
+      "seconds": 0.015,
+      "content": "/containers/test.mp4",
+      "seed": 1002
+    },
+    {
+      "model": "qwen3-06",
+      "case": "port",
+      "repeat": 2,
+      "ok": true,
+      "seconds": 0.016,
+      "content": "18096",
+      "seed": 1002
+    },
+    {
+      "model": "qwen3-17",
+      "case": "log",
+      "repeat": 1,
+      "ok": false,
+      "seconds": 0.063,
+      "content": "Ошибка: `EACCES`",
+      "seed": 1001
+    },
+    {
+      "model": "qwen3-17",
+      "case": "path",
+      "repeat": 1,
+      "ok": false,
+      "seconds": 0.062,
+      "content": "/cdrom:/media/test.mp4",
+      "seed": 1001
+    },
+    {
+      "model": "qwen3-17",
+      "case": "port",
+      "repeat": 1,
+      "ok": false,
+      "seconds": 0.156,
+      "content": "Порт, который открывается на хосте, — это **8096**.\n\nОтвет: **8096**",
+      "seed": 1001
+    },
+    {
+      "model": "qwen3-17",
+      "case": "log",
+      "repeat": 2,
+      "ok": false,
+      "seconds": 0.031,
+      "content": "Ошибка: `EACCES`",
+      "seed": 1002
+    },
+    {
+      "model": "qwen3-17",
+      "case": "path",
+      "repeat": 2,
+      "ok": false,
+      "seconds": 0.046,
+      "content": "/srv/downloads/complete/test.mp4",
+      "seed": 1002
+    },
+    {
+      "model": "qwen3-17",
+      "case": "port",
+      "repeat": 2,
+      "ok": false,
+      "seconds": 0.141,
+      "content": "Порт, который открывается на хосте, — это **8096**.\n\nОтвет: **8096**.",
+      "seed": 1002
+    }
+  ]
+}

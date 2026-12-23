@@ -1,0 +1,13 @@
+*.gguf
+*.zip
+*.part
+__pycache__/
+Clean9/payload/cases.json
+Clean9/payload/rubric.md
+Clean9/payload/system_prompt.txt
+BenchPilot/bin/
+BenchPilot/cache/
+BenchPilot/runs/
+BenchPilot/*.log
+BenchPilot/status.txt
+BenchPilot/latest.md
