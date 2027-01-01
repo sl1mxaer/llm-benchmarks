@@ -1,5 +1,12 @@
 # LLM — локальные тесты моделей
 
+## 26 декабря 2026 · 16 конфигураций на RTX 3070
+
+[Результаты CLEAN v1 и методика](automation/winpc-rtx3070/2026-12-26/README.md) · [480 измерений](automation/winpc-rtx3070/2026-12-26/runs.csv) · [Сводка](automation/winpc-rtx3070/2026-12-26/summary.csv) · [12 правок изображений](automation/winpc-rtx3070/2026-12-26/image-edits.csv)
+
+Лидеры на десяти диктовках — Gemma 4 26B (71,33/80) и Qwen4 35B (70/80). Отдельно разобраны ограничения GPT-OSS. Данные от 23 декабря ниже относятся к предыдущей серии.
+
+
 ## Новое тестирование · 23.12.2026 · WinPC / RTX 3070
 
 [**Результаты и план шести конфигураций**](automation/winpc-rtx3070/2026-12-23/README.md) · [Новый чат Kimi / OpenCode](automation/winpc-rtx3070/2026-12-23/HANDOFF.md) · [Запуск с MacBook](automation/winpc-rtx3070/2026-12-23/RUNBOOK.md) · [Все 60 ответов](automation/winpc-rtx3070/2026-12-23/REVIEW.md) · [Оценки CSV](automation/winpc-rtx3070/2026-12-23/scores.csv)
